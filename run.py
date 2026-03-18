@@ -1,5 +1,10 @@
 from main.voice import speak, listen
 from command.website import OpenWebsite
+from automation.browser import BrowserController
+
+# 🔥 START SELENIUM IMMEDIATELY
+BrowserController.start()
+BrowserController.open_google()
 
 speak("Assistant started")
 
